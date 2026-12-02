@@ -146,4 +146,4 @@ Worktree 会堆积。磁盘紧张时问：
 
 完整路由规则见 [`poteto-mode`](../../skills/poteto-mode/SKILL.md) 本身。
 
-下一篇：[理解代码](./03-understand.md)。
+下一篇：[理解代码](./03-understand.zh.md)。
